@@ -28,7 +28,7 @@ export default function App() {
   }
   useEffect(() => {
     setLoader(true);
-    fetch(`https://sonbek.uz/api/products?style=${select}`)
+    fetch(`https://jsonbek.uz/api/products?style=${select}`)
       .then((res) => {
         return res.json();
       })
