@@ -60,15 +60,14 @@ export default function App() {
 
   return (
     <div>
-      <Select
-        onChange={chooseOption}
-        value={select}
-        placeholder="Select option">
-        <option value="drama">Drama</option>
-        <option value="comedy">Kulguli</option>
-        <option value="romance">Ramantik</option>
-        <option value="adventure">Sarguzasht</option>
-      </Select>
+      <div className="g">
+        <Select onChange={chooseOption} value={select}>
+          <option value="drama">Drama</option>
+          <option value="comedy">Kulguli</option>
+          <option value="romance">Ramantik</option>
+          <option value="adventure">Sarguzasht</option>
+        </Select>
+      </div>
       <div className="grid">
         {APIdata.map((el) => {
           return (
